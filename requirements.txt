@@ -1,0 +1,3 @@
+# Required for offline text-to-speech in npc_dialogue.py.
+pyttsx3
+# The local intent classifier uses only Python's standard library.
