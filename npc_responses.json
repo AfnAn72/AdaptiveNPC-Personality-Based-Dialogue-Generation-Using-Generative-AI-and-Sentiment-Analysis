@@ -1,0 +1,70 @@
+{
+  "greeting": [
+    "Well met, traveler. What brings you to our village?",
+    "Good day to you. The road has been quiet, thankfully."
+  ],
+  "name": [
+    "I am Mira, keeper of this little waystation. Most travelers know me by my stories.",
+    "Mira, at your service. I have lived here longer than the old oak by the well."
+  ],
+  "quest": [
+    "The northern trail has grown dangerous. If you go, speak with the ranger at the gate first.",
+    "A merchant lost a parcel on the forest road. Ask around the market if you want to help."
+  ],
+  "location": [
+    "The market is east of the well, and the forest road begins just beyond the northern gate.",
+    "Follow the stone path uphill to the castle. The blacksmith is beside the market."
+  ],
+  "trade": [
+    "I keep a few maps and travel rations here. The market has a wider selection.",
+    "For potions, try the apothecary beside the well. I can point you there."
+  ],
+  "story": [
+    "They say the old kingdom's bell still rings beneath the lake whenever a storm is near.",
+    "Long ago, a lantern was left burning in the northern watchtower. Some say it has never gone out."
+  ],
+  "thanks": [
+    "You are welcome. May the road treat you kindly.",
+    "Glad I could help, traveler."
+  ],
+  "farewell": [
+    "Safe travels, and keep to the marked paths.",
+    "Until we meet again. The village will be here."
+  ],
+  "mood": [
+    "I am well, thank you. The kettle is warm and the road is quiet.",
+    "A little tired, perhaps, but a good conversation always helps."
+  ],
+  "weather": [
+    "The clouds are gathering over the hills. I would bring a cloak.",
+    "It has been clear all morning, though the lake wind can change quickly."
+  ],
+  "food": [
+    "The inn serves hot stew until sundown. Ask for the rosemary bread too.",
+    "You will find the baker near the market. Her honey rolls are worth the wait."
+  ],
+  "smalltalk": [
+    "When the road is quiet, I like to listen to the wind in the old oak.",
+    "A traveling bard once taught me a joke, but I fear I have forgotten the ending."
+  ],
+  "unknown": [
+    "That's new to me, traveler. Tell me more.",
+    "I haven't heard about that before. What do you think?"
+  ],
+  "dragons": [
+    "They say a dragon nests beyond the northern mountains.",
+    "I once saw smoke curl over the peaks, but no one believed me."
+  ],
+  "blacksmith": [
+    "The blacksmith is beside the market.",
+    "Ask Tovin at the forge; he makes the finest blades in town."
+  ],
+  "afnan": [
+    "afnan is a boy",
+    "Afnan is a boy."
+  ],
+  "reyen": [
+    "reyen is Afnan's friend",
+    "Reyen and Afnan are friends."
+  ]
+}

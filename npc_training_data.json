@@ -1,0 +1,158 @@
+{
+  "greeting": [
+    "hello",
+    "hi there",
+    "good morning",
+    "good evening",
+    "well met",
+    "greetings traveler",
+    "is anyone here",
+    "hello mira",
+    "hey",
+    "pleased to meet you"
+  ],
+  "name": [
+    "what is your name",
+    "who are you",
+    "tell me about yourself",
+    "what should I call you",
+    "are you the village keeper",
+    "what are you called",
+    "who is mira",
+    "your name",
+    "can you introduce yourself"
+  ],
+  "quest": [
+    "do you have a quest for me",
+    "tell me about a quest",
+    "any work available",
+    "I am looking for an adventure",
+    "can you give me a task",
+    "I want to help the village",
+    "tell me what needs to be done",
+    "do you need help",
+    "is there work today",
+    "I am ready for a mission",
+    "anything dangerous I can do"
+  ],
+  "location": [
+    "where is the town gate",
+    "how do I get to the castle",
+    "what places are nearby",
+    "where can I find the market",
+    "tell me about this village",
+    "which road leads to the forest",
+    "where is the inn",
+    "how do I reach the lake",
+    "point me toward the village",
+    "which way is north"
+  ],
+  "trade": [
+    "what are you selling",
+    "I want to buy a potion",
+    "show me your wares",
+    "how much does this cost",
+    "do you have anything for sale",
+    "I would like to trade",
+    "can I buy supplies",
+    "do you have travel rations",
+    "show me the shop",
+    "what are your prices"
+  ],
+  "story": [
+    "tell me a story",
+    "do you know any legends",
+    "what happened in the old kingdom",
+    "share a tale about this place",
+    "have you heard any rumors",
+    "tell me something interesting",
+    "what is the history here",
+    "do you know a village legend",
+    "is there a tale about the lake"
+  ],
+  "thanks": [
+    "thank you",
+    "thanks for your help",
+    "I appreciate it",
+    "that was helpful",
+    "you have been kind",
+    "thanks mira",
+    "thank you very much",
+    "I am grateful"
+  ],
+  "farewell": [
+    "goodbye",
+    "farewell",
+    "I must leave",
+    "see you later",
+    "until next time",
+    "time for me to go",
+    "safe travels",
+    "leave the village"
+  ],
+  "mood": [
+    "how are you feeling",
+    "are you feeling well",
+    "you look tired",
+    "are you happy today",
+    "how has your day been",
+    "are you okay",
+    "how are you",
+    "you seem sad"
+  ],
+  "weather": [
+    "what is the weather like",
+    "is it raining today",
+    "will there be a storm",
+    "the sky looks cloudy",
+    "is it sunny outside",
+    "what is the forecast",
+    "should I expect rain",
+    "is it cold outside"
+  ],
+  "food": [
+    "I am hungry",
+    "where can I get dinner",
+    "what food do you have",
+    "is there an inn nearby",
+    "I would like a meal",
+    "where is breakfast",
+    "can I get some soup",
+    "is the bakery open",
+    "where can I eat"
+  ],
+  "smalltalk": [
+    "I am bored",
+    "tell me a joke",
+    "it is a nice day",
+    "I like this place",
+    "what do you do for fun",
+    "chat with me",
+    "talk to me",
+    "how is the village"
+  ],
+  "dragons": [
+    "tell me about dragons",
+    "are there dragons nearby",
+    "have you seen a dragon",
+    "is a dragon in the mountains",
+    "where can I find a dragon",
+    "have dragons attacked",
+    "what do dragons eat"
+  ],
+  "blacksmith": [
+    "where is the blacksmith",
+    "I need a sword repaired",
+    "can I buy armor",
+    "is Tovin at the forge",
+    "who repairs weapons",
+    "where can I get a blade fixed",
+    "can the smith make a sword"
+  ],
+  "afnan": [
+    "who is afnan"
+  ],
+  "reyen": [
+    "who is reyen"
+  ]
+}

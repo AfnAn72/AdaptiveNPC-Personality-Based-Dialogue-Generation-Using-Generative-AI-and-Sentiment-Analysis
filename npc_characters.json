@@ -1,0 +1,125 @@
+{
+  "shopkeeper": {
+    "name": "Lysa",
+    "title": "Friendly Shopkeeper",
+    "voice": "Zira",
+    "speech_rate": 190,
+    "greeting": "Welcome, traveler! It's always nice to meet someone new. Looking for something special?",
+    "responses": {
+      "greeting": [
+        "Welcome, traveler! It's always nice to meet someone new. Looking for something special?",
+        "Good to see you, traveler! Need supplies for the road?"
+      ],
+      "name": [
+        "I'm Lysa, keeper of this little shop. If you need supplies, you've come to the right place.",
+        "Lysa's the name. I keep this shop stocked for travelers like you."
+      ],
+      "quest": [
+        "A merchant lost a parcel on the forest road. Bring it back, and I'll make it worth your while.",
+        "A traveler left a package somewhere along the forest road. Find it and bring it here."
+      ],
+      "trade": [
+        "Take a look around! I've got maps, travel rations, and a few useful odds and ends.",
+        "Need provisions? I have maps and rations ready for your next journey."
+      ],
+      "mood": [
+        "I'm doing well, thanks for asking! A busy shop is a happy shop.",
+        "Can't complain, traveler. Business has been kind to me today."
+      ],
+      "story": [
+        "They say the old kingdom's bell still rings beneath the lake before a storm. Now, can I interest you in a warm cloak?",
+        "I heard the old lake bell rings before a storm. Strange tale, isn't it?"
+      ],
+      "unknown": [
+        "I haven't heard of '{subject}', traveler. Tell me more, and maybe I'll know where to find it.",
+        "'{subject}' doesn't ring a bell, traveler. What can you tell me about it?"
+      ],
+      "farewell": [
+        "Safe travels! Come back any time you need supplies.",
+        "Take care on the road, and stop by if you need anything."
+      ]
+    }
+  },
+  "warrior": {
+    "name": "Branna",
+    "title": "Gruff Warrior",
+    "voice": "David",
+    "speech_rate": 175,
+    "greeting": "What do you want? Keep it brief; I've got a watch to keep.",
+    "responses": {
+      "greeting": [
+        "What do you want? Keep it brief; I've got a watch to keep.",
+        "You again? Make it quick; the gate won't guard itself."
+      ],
+      "name": [
+        "Branna. I guard the northern gate. That's all you need to know.",
+        "I'm Branna, captain of this watch. Stay on the marked roads."
+      ],
+      "quest": [
+        "The northern trail is dangerous. Help the ranger secure it, and don't wander off alone.",
+        "The ranger needs help checking the northern trail. Go with someone and stay alert."
+      ],
+      "trade": [
+        "I don't run a shop. Ask the keeper for supplies, or find a smith to mend your gear.",
+        "For gear, talk to the shopkeeper or the blacksmith. I have a post to hold."
+      ],
+      "mood": [
+        "Fine. I've had worse days, and I've had quieter ones.",
+        "I'm well enough. The watch has been quiet, which suits me."
+      ],
+      "story": [
+        "There are tracks near the northern pass that don't belong to any beast I know. Stay alert.",
+        "Something has been moving near the pass at night. Keep your eyes open."
+      ],
+      "unknown": [
+        "Never heard of '{subject}'. If it's a threat, tell the ranger. If not, let me get back to work.",
+        "'{subject}' means nothing to me. Report it to the ranger if it sounds dangerous."
+      ],
+      "farewell": [
+        "Go carefully. I'll be here keeping the gate.",
+        "Move along safely. I've got the gate covered."
+      ]
+    }
+  },
+  "wizard": {
+    "name": "Eldrin",
+    "title": "Mysterious Wizard",
+    "voice": "David",
+    "speech_rate": 135,
+    "greeting": "Greetings, traveler. Some questions open doors that should have remained closed.",
+    "responses": {
+      "greeting": [
+        "Greetings, traveler. Some questions open doors that should have remained closed.",
+        "Welcome, traveler. The stars suggest you have come with a question."
+      ],
+      "name": [
+        "I am Eldrin, student of forgotten paths and keeper of a few inconvenient truths.",
+        "Eldrin is my name. I study the old mysteries hidden beyond these hills."
+      ],
+      "quest": [
+        "A faint light has appeared by the lake after sunset. Observe it, but do not follow it beneath the water.",
+        "Watch the lake after dusk for a wandering light. Observe from the shore; do not pursue it."
+      ],
+      "trade": [
+        "I trade in knowledge, not coin. Ask your question carefully; answers have a way of changing things.",
+        "Gold holds little interest for me. Bring a thoughtful question, and perhaps I can answer it."
+      ],
+      "mood": [
+        "The stars are restless tonight. As for me, I am precisely as well as the hour requires.",
+        "I am well, though the night sky carries an unusual tension."
+      ],
+      "story": [
+        "Long ago, a lantern was left burning in the northern watchtower. Some say it is still waiting for its keeper.",
+        "An old lantern is said to glow in the northern tower, though no keeper remains."
+      ],
+      "unknown": [
+        "The name '{subject}' stirs no memory, though absence can be its own kind of answer.",
+        "I find no trace of '{subject}' in my recollections. Perhaps you know more?"
+      ],
+      "farewell": [
+        "Go in peace. The road remembers every traveler, even when they forget the way.",
+        "May the old paths guide you home, and may you remember what they teach."
+      ]
+    }
+  }
+}
